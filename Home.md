@@ -1,1 +1,1 @@
-Welcome to the RocketAPI wiki!
+Welcome to RocketAPI
